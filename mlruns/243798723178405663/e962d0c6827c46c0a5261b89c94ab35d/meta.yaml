@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/243798723178405663/e962d0c6827c46c0a5261b89c94ab35d/artifacts
+end_time: 1757115604697
+entry_point_name: ''
+experiment_id: '243798723178405663'
+lifecycle_stage: active
+run_id: e962d0c6827c46c0a5261b89c94ab35d
+run_name: charming-conch-392
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757115604175
+status: 4
+tags: []
+user_id: codespace

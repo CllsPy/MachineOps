@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/243798723178405663/2cedae3a5a7e42e3b54a591dd1e6df7f/artifacts
+end_time: 1757115634984
+entry_point_name: ''
+experiment_id: '243798723178405663'
+lifecycle_stage: active
+run_id: 2cedae3a5a7e42e3b54a591dd1e6df7f
+run_name: capricious-skink-512
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757115634770
+status: 4
+tags: []
+user_id: codespace

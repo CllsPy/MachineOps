@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/243798723178405663/c381d7ac9ed44a55bd5b0407fc42208f/artifacts
+end_time: 1757115747726
+entry_point_name: ''
+experiment_id: '243798723178405663'
+lifecycle_stage: active
+run_id: c381d7ac9ed44a55bd5b0407fc42208f
+run_name: intelligent-wasp-348
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757115744504
+status: 3
+tags: []
+user_id: codespace

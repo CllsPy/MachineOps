@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/243798723178405663/79e2dd0841094eadb22139d537b3b5d5/artifacts
+end_time: 1757115589475
+entry_point_name: ''
+experiment_id: '243798723178405663'
+lifecycle_stage: active
+run_id: 79e2dd0841094eadb22139d537b3b5d5
+run_name: trusting-deer-724
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757115589280
+status: 4
+tags: []
+user_id: codespace

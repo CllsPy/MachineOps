@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/243798723178405663/47516f68e4984baeb63abee444a60d46/artifacts
+end_time: 1757115683620
+entry_point_name: ''
+experiment_id: '243798723178405663'
+lifecycle_stage: active
+run_id: 47516f68e4984baeb63abee444a60d46
+run_name: enthused-elk-749
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757115680386
+status: 3
+tags: []
+user_id: codespace

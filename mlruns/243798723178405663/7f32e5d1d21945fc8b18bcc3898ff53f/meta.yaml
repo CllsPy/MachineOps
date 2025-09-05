@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/243798723178405663/7f32e5d1d21945fc8b18bcc3898ff53f/artifacts
+end_time: 1757115531877
+entry_point_name: ''
+experiment_id: '243798723178405663'
+lifecycle_stage: active
+run_id: 7f32e5d1d21945fc8b18bcc3898ff53f
+run_name: exultant-roo-584
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757115531683
+status: 4
+tags: []
+user_id: codespace

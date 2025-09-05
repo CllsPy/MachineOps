@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/243798723178405663/d18e75c7df4742599c8f3f7a7282f524/artifacts
+end_time: 1757115709614
+entry_point_name: ''
+experiment_id: '243798723178405663'
+lifecycle_stage: active
+run_id: d18e75c7df4742599c8f3f7a7282f524
+run_name: ambitious-gull-439
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757115706159
+status: 3
+tags: []
+user_id: codespace

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/243798723178405663/972b61c841b24a86bf715cd9a5da5fa5/artifacts
+end_time: 1757115452157
+entry_point_name: ''
+experiment_id: '243798723178405663'
+lifecycle_stage: active
+run_id: 972b61c841b24a86bf715cd9a5da5fa5
+run_name: efficient-finch-243
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757115451951
+status: 4
+tags: []
+user_id: codespace

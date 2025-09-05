@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/243798723178405663/ec01afc0a0564cc2bc54c469bdfe386f/artifacts
+end_time: 1757115409393
+entry_point_name: ''
+experiment_id: '243798723178405663'
+lifecycle_stage: active
+run_id: ec01afc0a0564cc2bc54c469bdfe386f
+run_name: traveling-moth-125
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757115409337
+status: 4
+tags: []
+user_id: codespace

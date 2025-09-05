@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/243798723178405663/models/m-5138bb521f6b45e49b13a418875f9a49/artifacts
+creation_timestamp: 1757115604419
+experiment_id: '243798723178405663'
+last_updated_timestamp: 1757115604694
+model_id: m-5138bb521f6b45e49b13a418875f9a49
+model_type: ''
+name: iris_model
+source_run_id: e962d0c6827c46c0a5261b89c94ab35d
+status: 3
+status_message: null
